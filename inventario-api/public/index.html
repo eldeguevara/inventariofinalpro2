@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel de Inventario</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Sistema de Inventario y Compras</h1>
+  </header>
+
+  <main id="main">
+
+    <!-- LOGIN -->
+    <section id="login-section">
+      <h2>Iniciar sesión</h2>
+      <input id="username" placeholder="Usuario">
+      <input id="password" type="password" placeholder="Contraseña">
+      <button onclick="login()">Entrar</button>
+      <p id="login-msg"></p>
+    </section>
+
+    <!-- DASHBOARD -->
+    <section id="dashboard" class="hidden">
+
+      <nav>
+        <button onclick="showTab('productos')">Productos</button>
+        <button onclick="showTab('proveedores')">Proveedores</button>
+        <button onclick="showTab('compras')">Compras</button>
+      </nav>
+
+      <div id="content"></div>
+
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
